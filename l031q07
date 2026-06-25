@@ -1,0 +1,17 @@
+//Fazer um algoritmo que pergunte 3 números e apresente a média aritmética entre estes 3 números.
+
+let num1, num2, num3;
+let arit;
+
+console.log("Informe o primeiro número:");
+num 1 = 5;
+
+console.log("Informe o segundo número:");
+num 2 = 4;
+
+console.log("Informe o terceiro número:");
+num 3 = 6;
+
+arit = (num1  + num2 + num3) / 3;
+
+console.log(`A média aritmético dos 3 números é: ${arit}`);

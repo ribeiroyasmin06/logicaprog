@@ -2,6 +2,7 @@
 
 let cont = 1
 let acum = 0
+
 do{
     acum = acum + cont;
     cont = cont + 1;
